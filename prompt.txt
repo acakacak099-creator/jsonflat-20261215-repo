@@ -1,0 +1,1 @@
+Work all free make.fun bounties autonomously following the six-step workflow (scout, research, build fresh, test, verify checks green, submit) and report only results. Build this JSON flattener entry fresh from the kit rules.
